@@ -1,0 +1,77 @@
+[
+  {
+    "question_num": 1,
+    "type": "3",
+    "type_name": "single",
+    "title": "您的性别",
+    "options": ["男", "女"]
+  },
+  {
+    "question_num": 2,
+    "type": "3",
+    "type_name": "single",
+    "title": "您的年级",
+    "options": ["大一", "大二", "大三", "大四", "研究生"]
+  },
+  {
+    "question_num": 3,
+    "type": "5",
+    "type_name": "scale",
+    "title": "您对校园生活的满意度",
+    "options": ["非常不满意", "不满意", "一般", "满意", "非常满意"]
+  },
+  {
+    "question_num": 4,
+    "type": "4",
+    "type_name": "multiple",
+    "title": "您常用的社交媒体（多选）",
+    "options": ["微信", "微博", "抖音", "小红书", "B站", "知乎", "其他"]
+  },
+  {
+    "question_num": 5,
+    "type": "6",
+    "type_name": "matrix",
+    "title": "请对以下方面进行评价",
+    "matrix": {
+      "rows": ["教学质量", "校园环境", "食堂伙食"],
+      "columns": ["非常不满意", "不满意", "一般", "满意", "非常满意"]
+    }
+  },
+  {
+    "question_num": 6,
+    "type": "7",
+    "type_name": "droplist",
+    "title": "您所在的省份",
+    "options": ["北京", "上海", "广东", "浙江", "江苏", "其他"]
+  },
+  {
+    "question_num": 7,
+    "type": "1",
+    "type_name": "fill_blank",
+    "title": "请填写您的建议",
+    "options": []
+  },
+  {
+    "question_num": 8,
+    "type": "8",
+    "type_name": "slider",
+    "title": "您对学校的整体评分"
+  },
+  {
+    "question_num": 9,
+    "type": "11",
+    "type_name": "reorder",
+    "title": "请按重要性排序",
+    "options": ["学业", "社交", "健康", "兴趣"]
+  },
+  {
+    "question_num": 10,
+    "type": "6",
+    "type_name": "matrix",
+    "title": "您对以下服务的评价",
+    "matrix": {
+      "rows": ["图书馆", "体育馆", "医务室"],
+      "columns": ["很差", "较差", "一般", "较好", "很好"]
+    }
+  }
+]
